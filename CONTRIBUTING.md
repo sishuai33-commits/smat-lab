@@ -1,6 +1,6 @@
 # Contributing research
 
-This candidate is under owner review. Do not submit private traces, credentials, credentials embedded in URLs, unpublished code, usage screenshots or user prompts. Do not post proprietary artifacts to public issues for troubleshooting.
+Submit only material you have the right to share under the relevant [code](LICENSE) or [content](LICENSE-CONTENT.md) license. Do not submit private traces, credentials, authenticated URLs, unpublished third-party code, usage screenshots or user prompts. Do not post proprietary artifacts to public issues for troubleshooting.
 
 ## Useful contributions
 
@@ -24,4 +24,4 @@ A changed projection is a new snapshot, not a fix to make a test green. Preserve
 
 ## Decision policy
 
-Research observations, hypotheses and adopted behavior are separate. Propose a mechanism only with its triggering condition, expected effect, counterexample and retirement rule. A deterministic defect can justify a regression test. An observed association in one case is not a reason to mandate a team-wide policy. Distribution, licenses and any new model-backed execution require separate maintainer approval.
+Research observations, hypotheses and adopted behavior are separate. Propose a mechanism only with its triggering condition, expected effect, counterexample and retirement rule. A deterministic defect can justify a regression test. An observed association in one case is not a reason to mandate a team-wide policy. Changes to the release scope, licensing and any new project-funded model runs require maintainer approval.

@@ -20,13 +20,14 @@ def render(obs, result):
     def line(y):
         svg.append(f'<path d="M40 {y}H960" stroke="{rule}"/>')
 
-    label(40, 37, 'SMAT LAB     /     CASE E5                                      01    DEVELOPMENT RUN', 15, teal, 700)
+    label(40, 37, 'SMAT LAB · CASE E5', 15, teal, 700, 'start')
+    label(960, 37, '01 · DEVELOPMENT RUN', 15, teal, 700, 'end')
     label(40, 84, 'Shorter development run, same final barrier', 35, ink, 700)
     label(40, 116, 'One run per arm. Both scored 100 on the development rubric. Neither passed all terminal checks.', 18, muted)
     line(139)
     label(40, 171, 'ARM', 14, muted, 700)
-    label(135, 171, 'RUN + CLEANUP   /   MINUTES', 14, muted, 700)
-    for x, title in [(660, 'EST. USD'), (787, 'BLIND'), (933, 'BGE')]:
+    label(135, 171, 'RUN + CLEANUP (MINUTES)', 14, muted, 700)
+    for x, title in [(675, 'EST. USD'), (810, 'BLIND'), (960, 'BGE')]:
         label(x, 171, title, 14, muted, 700, 'end')
     for y, key, color in [(212, 'solo', ink), (265, 'team', teal)]:
         row, agg = obs['E5'][key], pair[key]
@@ -35,17 +36,19 @@ def render(obs, result):
         label(40, y, key.title(), 19, color, 700)
         bar(135, y - 19, width, color)
         label(round(147 + width), y, f'{minutes:.2f}', 19, color, 700)
-        for x, val in [(660, f'{row["usd"]:.2f}'), (787, f'{agg["blind_passed"]} / 3'), (933, f'{agg["bge_passed"]} / 13')]:
+        for x, val in [(675, f'{row["usd"]:.2f}'), (810, f'{agg["blind_passed"]} / 3'), (960, f'{agg["bge_passed"]} / 13')]:
             label(x, y, val, 19, color, 700, 'end')
-    label(40, 306, f'{pair["seconds_saved"]/60:.2f} fewer minutes   /   {pair["cost_change_pct"]:+.2f}% estimated cost   /   {pair["joint_failures"]} identical failures among 76 checks', 17, muted)
+    label(40, 306, f'{pair["seconds_saved"]/60:.2f} fewer min · {pair["cost_change_pct"]:+.2f}% est. cost · {pair["joint_failures"]}/76 identical misses (same as starter baseline)', 16, muted)
     line(330)
-    label(40, 365, 'SEPARATE CASE E6     /     ATTEMPT COST', 15, teal, 700)
+    label(40, 365, 'SEPARATE CASE E6 · ATTEMPT COST', 15, teal, 700, 'start')
+    label(960, 365, '02 · DIAGNOSTIC EXERCISE', 15, teal, 700, 'end')
     label(40, 403, 'Timeouts consumed more than half the recorded spend', 25, ink, 700)
     pivot = 920 * bill['completed']['usd'] / bill['all']['usd']
     bar(40, 423, pivot, teal)
     bar(round(40 + pivot, 2), 423, 920 - pivot, orange)
-    for x, k, color in [(40, 'completed', teal), (round(40 + pivot), 'timeouts', orange)]:
-        label(x, 476, f'{bill[k]["n"]} {k}   /   USD {bill[k]["usd"]:.4f}', 18, color, 700)
+    completed_pct = 100 - bill['timeout_cost_pct']
+    label(40, 476, f'{bill["completed"]["n"]} completed · USD {bill["completed"]["usd"]:.4f} ({completed_pct:.1f}%)', 18, teal, 700, 'start')
+    label(960, 476, f'{bill["timeouts"]["n"]} timeouts · USD {bill["timeouts"]["usd"]:.4f} ({bill["timeout_cost_pct"]:.1f}%)', 18, orange, 700, 'end')
     label(40, 519, 'Catalog estimates, not invoices. Different tasks; gate counts are not independent samples.', 16, muted)
     svg.append('</svg>')
     return '\n'.join(svg) + '\n'

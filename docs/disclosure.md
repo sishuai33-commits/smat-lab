@@ -19,11 +19,11 @@ A new repository is populated from a positive list of newly prepared materials. 
 | Original task trees, actual integrations, credential adapters, third-party model assets, live runner, raw archives and debug captures | Withhold pending a separate review of ownership, permissions and distribution safety |
 | Synthetic probes, analysis and derived figure | Include, clearly labeled as retrospective or illustrative |
 
-A content hash detects change, not ground truth or anonymity. Sparse results, costs and public model labels can still be linked to another description of the same research. An owner must decide whether that residual risk and the public attribution are acceptable before publication. If not, coarsen or remove the affected fields and regenerate the claims. A public hosting account may itself identify the publisher even with neutral Git metadata.
+A content hash detects change, not ground truth or anonymity. Sparse results, costs and public model labels can still be linked to another description of the same research. For each release the owner must assess that residual risk and the public attribution before publication. If not, coarsen or remove the affected fields and regenerate the claims. A public hosting account may itself identify the publisher even with neutral Git metadata.
 
 ## Publication boundary
 
-This is a local review candidate. A license is **not** granted by the presence of these files. Before a public release, confirm the publishing account, attribution, repository name, license scope for code, data and manuscripts, and the exact reviewed tree. Verify a clean export rather than pushing an experimental working directory. Serve no untrusted logs or live secrets. If a sensitive item is discovered, stop release, notify the owner privately, replace the candidate with a clean export and review the history as well as the working tree. Revocation of any leaked secret is a separate owner-controlled action.
+The public code and tests use the [MIT license](../LICENSE). Original manuscripts, figures, documentation and data compilations use [CC BY 4.0](../LICENSE-CONTENT.md) where applicable. These terms do not apply to private sources, cited papers or third-party assets. For each release confirm the publishing account, attribution, license scope and exact reviewed tree. Verify a clean export rather than pushing an experimental working directory. Serve no untrusted logs or live secrets. If a sensitive item is discovered, stop release, notify the owner privately, replace the candidate with a clean export and review the history as well as the working tree. Revocation of any leaked secret is a separate owner-controlled action.
 
 ## Roadmap
 
