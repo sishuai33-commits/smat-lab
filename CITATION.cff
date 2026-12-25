@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these materials, cite the report and record the research snapshot and artifact version."
+title: "SMAT Lab: Beyond Parallelism? Development speed, shared errors and evidence revision in agent teams"
+type: software
+authors:
+  - name: "SMAT Lab contributors"
+version: "0.1.0-rc.1"
+abstract: "Offline analysis, aggregate observations and synthetic counterexamples accompanying an independent, retrospective case series on self-managing agent teams."
+keywords:
+  - self-managing agent teams
+  - evaluation
+  - reproducibility
+  - error overlap

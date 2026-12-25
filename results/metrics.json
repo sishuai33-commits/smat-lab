@@ -1,0 +1,87 @@
+{
+  "E1": {
+    "adaptive_fixes_vs_solo": 1,
+    "adaptive_losses_vs_solo": 3,
+    "common_misses": 7,
+    "oracle_correct": 53,
+    "spread_full_tokens": 3.28523,
+    "spread_net_tokens": 2.30413,
+    "spread_usd": 2.35472
+  },
+  "E2": {
+    "team_minus_start_points": 50.85
+  },
+  "E3": {
+    "seconds_from_first_best_to_stop": 1720.626
+  },
+  "E4": {
+    "team_over_solo_cost": 3.65252
+  },
+  "E5": {
+    "cost_change_pct": 1.0281,
+    "joint_failures": 14,
+    "rank_or_flag_agreement": 76,
+    "seconds_saved": 808.097,
+    "solo": {
+      "bge_passed": 8,
+      "blind_passed": 3,
+      "dev_wall_minutes": 28.955,
+      "doc_hits": 4,
+      "negative_passes": 2
+    },
+    "speedup": 1.869694,
+    "team": {
+      "bge_passed": 8,
+      "blind_passed": 2,
+      "dev_wall_minutes": 15.486,
+      "doc_hits": 4,
+      "negative_passes": 2
+    },
+    "time_saved_pct": 46.5153
+  },
+  "E5_post": {
+    "final": 13,
+    "intermediate": 11
+  },
+  "E6": {
+    "all": {
+      "n": 10,
+      "tokens": 3885390,
+      "tools": 243,
+      "usd": 8.968365
+    },
+    "completed": {
+      "n": 7,
+      "tokens": 1700880,
+      "tools": 168,
+      "usd": 4.052316
+    },
+    "timeout_cost_pct": 54.8154,
+    "timeouts": {
+      "n": 3,
+      "tokens": 2184510,
+      "tools": 75,
+      "usd": 4.916049
+    }
+  },
+  "synthetic": {
+    "alerts_at_steps": [
+      3
+    ],
+    "early_draft_releasable": false,
+    "eligible_times": [
+      0,
+      3600
+    ],
+    "interleaving": {
+      "gap_estimate": 4,
+      "row_count": 2
+    },
+    "non_dominated": [
+      "careful",
+      "fast"
+    ],
+    "revised_draft_releasable": true,
+    "synthetic_only": true
+  }
+}

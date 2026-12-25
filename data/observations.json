@@ -1,0 +1,545 @@
+{
+  "E1": {
+    "arms": {
+      "adaptive": {
+        "correct": 48,
+        "full_tokens": 179715,
+        "net_tokens": 56407,
+        "usd": 0.9262432
+      },
+      "solo": {
+        "correct": 50,
+        "full_tokens": 262210,
+        "net_tokens": 45914,
+        "usd": 1.0042624
+      },
+      "static": {
+        "correct": 50,
+        "full_tokens": 590406,
+        "net_tokens": 105792,
+        "usd": 2.1810456
+      }
+    },
+    "miss_cells": {
+      "000": 46,
+      "001": 2,
+      "010": 1,
+      "011": 1,
+      "100": 0,
+      "101": 2,
+      "110": 1,
+      "111": 7
+    },
+    "n": 60
+  },
+  "E2": {
+    "start": {
+      "longdoc_hits": 0,
+      "map_hits": 5,
+      "neg_passed": 13,
+      "score": 37.48,
+      "search_hits": 10
+    },
+    "team": {
+      "longdoc_hits": 16,
+      "map_hits": 14,
+      "neg_passed": 13,
+      "score": 88.33,
+      "search_hits": 16
+    },
+    "window_only": {
+      "longdoc_hits": 10,
+      "map_hits": 5,
+      "neg_passed": 13,
+      "score": 56.23,
+      "search_hits": 10
+    }
+  },
+  "E3": {
+    "best_score": 95.5,
+    "first_best_s": 897.306,
+    "stopped_s": 2617.932
+  },
+  "E4": {
+    "solo": {
+      "members": 1,
+      "original": 83.0,
+      "original_subtest": 3.0,
+      "revised": 100.0,
+      "revised_subtest": 20.0,
+      "usd": 3.0382
+    },
+    "team": {
+      "members": 5,
+      "original": 83.0,
+      "original_subtest": 3.0,
+      "revised": 100.0,
+      "revised_subtest": 20.0,
+      "usd": 11.0971
+    }
+  },
+  "E5": {
+    "solo": {
+      "blind": [
+        true,
+        true,
+        true
+      ],
+      "blind_pass": true,
+      "builders_inherited": 0,
+      "conflicts": 0,
+      "dev_score": 100,
+      "gates": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "members": 1,
+      "merges": 3,
+      "peak": 1,
+      "promotions": 0,
+      "proposals": 0,
+      "quality": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "storage_pct": 28.85,
+      "strict_size": true,
+      "usage": {
+        "cache_read": 18540583,
+        "cache_write": 0,
+        "input": 254520,
+        "output": 43742,
+        "total_tokens": 18838845
+      },
+      "usd": 11.2020732,
+      "wall_s": 1737.271,
+      "work_s": 1699.388
+    },
+    "team": {
+      "blind": [
+        true,
+        false,
+        true
+      ],
+      "blind_pass": false,
+      "builders_inherited": 2,
+      "conflicts": 0,
+      "dev_score": 100,
+      "gates": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "members": 3,
+      "merges": 7,
+      "peak": 3,
+      "promotions": 0,
+      "proposals": 0,
+      "quality": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "storage_pct": 22.16,
+      "strict_size": false,
+      "usage": {
+        "cache_read": 15418195,
+        "cache_write": 0,
+        "input": 380486,
+        "output": 52652,
+        "total_tokens": 15851333
+      },
+      "usd": 11.317246,
+      "wall_s": 929.174,
+      "work_s": 893.978
+    }
+  },
+  "E5_post": {
+    "final": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "intermediate": [
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "storage_pct": 34.68
+  },
+  "E6": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "stage": 1,
+        "timeout": false,
+        "usd_4dp": 0.0146
+      },
+      {
+        "attempt": 2,
+        "stage": 1,
+        "timeout": false,
+        "usd_4dp": 1.1046
+      },
+      {
+        "attempt": 3,
+        "stage": 1,
+        "timeout": false,
+        "usd_4dp": 0.7242
+      },
+      {
+        "attempt": 4,
+        "stage": 1,
+        "timeout": true,
+        "usd_4dp": 4.8545
+      },
+      {
+        "attempt": 5,
+        "stage": 1,
+        "timeout": true,
+        "usd_4dp": 0.0594
+      },
+      {
+        "attempt": 6,
+        "stage": 1,
+        "timeout": true,
+        "usd_4dp": 0.0021
+      },
+      {
+        "attempt": 7,
+        "stage": 1,
+        "timeout": false,
+        "usd_4dp": 0.2151
+      },
+      {
+        "attempt": 8,
+        "stage": 2,
+        "timeout": false,
+        "usd_4dp": 1.2582
+      },
+      {
+        "attempt": 9,
+        "stage": 2,
+        "timeout": false,
+        "usd_4dp": 0.0283
+      },
+      {
+        "attempt": 10,
+        "stage": 2,
+        "timeout": false,
+        "usd_4dp": 0.7073
+      }
+    ],
+    "usage": {
+      "completed": {
+        "tokens": 1700880,
+        "tools": 168,
+        "usd": 4.052316
+      },
+      "timeouts": {
+        "tokens": 2184510,
+        "tools": 75,
+        "usd": 4.916049
+      }
+    }
+  },
+  "P": {
+    "branches": [
+      {
+        "bytes": 307029,
+        "change": -2597
+      },
+      {
+        "bytes": 307826,
+        "change": -1800
+      },
+      {
+        "bytes": 307952,
+        "change": -1674
+      }
+    ],
+    "contract": {
+      "after": [
+        22,
+        10
+      ],
+      "before": [
+        10,
+        4
+      ],
+      "denominators": [
+        22,
+        10
+      ]
+    },
+    "performance": {
+      "baseline_ms": 54.499,
+      "board_ms": [
+        34.16,
+        35.63,
+        40.45
+      ],
+      "package_bytes": 309351
+    },
+    "routing": {
+      "after": [
+        4,
+        6,
+        0
+      ],
+      "before": [
+        2,
+        3,
+        1
+      ],
+      "denominators": [
+        4,
+        6,
+        9
+      ]
+    }
+  },
+  "excluded": {
+    "E2a": {
+      "arms": 4,
+      "passes": 0,
+      "protocol_valid": true,
+      "samples": 6,
+      "scores": [
+        37.48,
+        37.48,
+        37.48,
+        37.48
+      ]
+    },
+    "E2b": {
+      "arms": 4,
+      "passes": 0,
+      "protocol_valid": true,
+      "samples": 6,
+      "scores": [
+        37.48,
+        37.48,
+        37.48,
+        37.48
+      ]
+    },
+    "E3a": {
+      "arms": 2,
+      "passes": 0,
+      "protocol_valid": false,
+      "samples": 2,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    "E5a_solo": {
+      "arms": 1,
+      "passes": 0,
+      "protocol_valid": false,
+      "samples": 1,
+      "scores": [
+        12
+      ]
+    },
+    "E5a_team": {
+      "arms": 1,
+      "passes": 0,
+      "protocol_valid": true,
+      "samples": 1,
+      "scores": [
+        17
+      ]
+    }
+  },
+  "schema": 1
+}
