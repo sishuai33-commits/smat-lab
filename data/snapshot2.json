@@ -1,0 +1,50 @@
+{
+  "E7": {
+    "A": {"raw": "HHUHUU", "baseline": "HUUHUU", "candidate": "UUUHUU"},
+    "B": {"raw": "HHUHUU", "baseline": "UUUHUU", "candidate": "UHUUUX"}
+  },
+  "E8": {
+    "answerable": 6,
+    "baseline_complete": 6,
+    "exact_user_only_complete": 1,
+    "negatives": 2,
+    "exact_user_only_no_user_candidate": 2
+  },
+  "E9": {
+    "before": {"effective_corrections": 1, "audit_passed": true},
+    "after": {"effective_corrections": 0, "audit_passed": true},
+    "identical_projection_bytes": true
+  },
+  "E10": {
+    "trials_per_method": 3,
+    "static_import_passed": 0,
+    "resolve_again_passed": 3
+  },
+  "E11": {
+    "positive": 16,
+    "negative": 4,
+    "independent_successors": 2,
+    "answers": {
+      "first": {"exact_minimum_sets": 20, "fabricated_citations": 0, "distractor_citations": 23, "calls": 99},
+      "second": {"exact_minimum_sets": 20, "fabricated_citations": 0, "distractor_citations": 43, "calls": 80}
+    },
+    "offline_replay": {
+      "original": {"returned_bytes": 28325, "internal_bytes": 100544},
+      "repacked": {"returned_bytes": 25760, "internal_bytes": 50083}
+    }
+  },
+  "E12": {
+    "authored_examples": 2,
+    "boundary_cases": 1,
+    "distractor_cards": 3,
+    "ranks": [1, 1],
+    "cards_per_query": 5,
+    "direct_original_text": 0
+  },
+  "negative_control": {
+    "pairs": 3,
+    "interrupted_pairs": 1,
+    "informed": {"H": 1, "U": 1},
+    "blind": {"H": 1, "U": 1}
+  }
+}

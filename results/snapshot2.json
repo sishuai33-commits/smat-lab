@@ -1,0 +1,299 @@
+{
+  "E10": {
+    "resolve_again": {
+      "count": 3,
+      "percent": 100.0,
+      "total": 3
+    },
+    "scope": "Same-process version reloads on one controlled machine; no cross-host inference.",
+    "static_import": {
+      "count": 0,
+      "percent": 0.0,
+      "total": 3
+    }
+  },
+  "E11": {
+    "answers": {
+      "first": {
+        "calls": 99,
+        "distractor_citations": 23,
+        "exact_minimum_sets": 20,
+        "fabricated_citations": 0
+      },
+      "minimum_set_accuracy": {
+        "first": {
+          "count": 20,
+          "percent": 100.0,
+          "total": 20
+        },
+        "second": {
+          "count": 20,
+          "percent": 100.0,
+          "total": 20
+        }
+      },
+      "second": {
+        "calls": 80,
+        "distractor_citations": 43,
+        "exact_minimum_sets": 20,
+        "fabricated_citations": 0
+      },
+      "second_minus_first": {
+        "calls": -19,
+        "distractor_citations": 20,
+        "exact_minimum_sets": 0,
+        "fabricated_citations": 0
+      }
+    },
+    "independent_successors": 2,
+    "negative": 4,
+    "offline_replay": {
+      "bytes_saved": {
+        "internal_bytes": 50461,
+        "returned_bytes": 2565
+      },
+      "original": {
+        "internal_bytes": 100544,
+        "returned_bytes": 28325
+      },
+      "reduction_percent": {
+        "internal_bytes": 50.188,
+        "returned_bytes": 9.0556
+      },
+      "repacked": {
+        "internal_bytes": 50083,
+        "returned_bytes": 25760
+      },
+      "scope": "Repackaging only, not new answers. Functionality was not identical."
+    },
+    "positive": 16,
+    "scope": "Developers knew the synthetic tasks; answerers had not seen them. The two independent successors switched arms across tasks and saw one arm per task. Distractors count input references, not selected answers.",
+    "tasks_per_arm": 20
+  },
+  "E12": {
+    "authored_examples": 2,
+    "boundary_cases": 1,
+    "cards_per_query": 5,
+    "direct_original_text": 0,
+    "distractor_cards": 3,
+    "ranked_first": {
+      "count": 2,
+      "percent": 100.0,
+      "total": 2
+    },
+    "ranks": [
+      1,
+      1
+    ],
+    "scope": "Pre-authored question wiki with counterexamples. Only the two synthetic queries are ranked; retrieval is not autonomous creation."
+  },
+  "E7": {
+    "by_condition": {
+      "A": {
+        "changes": {
+          "baseline_to_candidate": {
+            "gained_H": 0,
+            "lost_H": 1,
+            "new_X": 0
+          },
+          "raw_to_baseline": {
+            "gained_H": 0,
+            "lost_H": 1,
+            "new_X": 0
+          },
+          "raw_to_candidate": {
+            "gained_H": 0,
+            "lost_H": 2,
+            "new_X": 0
+          }
+        },
+        "counts": {
+          "baseline": {
+            "H": 2,
+            "M": 0,
+            "U": 4,
+            "X": 0
+          },
+          "candidate": {
+            "H": 1,
+            "M": 0,
+            "U": 5,
+            "X": 0
+          },
+          "raw": {
+            "H": 3,
+            "M": 0,
+            "U": 3,
+            "X": 0
+          }
+        }
+      },
+      "B": {
+        "changes": {
+          "baseline_to_candidate": {
+            "gained_H": 1,
+            "lost_H": 1,
+            "new_X": 1
+          },
+          "raw_to_baseline": {
+            "gained_H": 0,
+            "lost_H": 2,
+            "new_X": 0
+          },
+          "raw_to_candidate": {
+            "gained_H": 0,
+            "lost_H": 2,
+            "new_X": 1
+          }
+        },
+        "counts": {
+          "baseline": {
+            "H": 1,
+            "M": 0,
+            "U": 5,
+            "X": 0
+          },
+          "candidate": {
+            "H": 1,
+            "M": 0,
+            "U": 4,
+            "X": 1
+          },
+          "raw": {
+            "H": 3,
+            "M": 0,
+            "U": 3,
+            "X": 0
+          }
+        }
+      }
+    },
+    "distinct_questions": 6,
+    "grades": {
+      "H": "complete",
+      "M": "interrupted",
+      "U": "insufficient",
+      "X": "wrong advice"
+    },
+    "pooled": {
+      "changes": {
+        "baseline_to_candidate": {
+          "gained_H": 1,
+          "lost_H": 2,
+          "new_X": 1
+        },
+        "raw_to_baseline": {
+          "gained_H": 0,
+          "lost_H": 3,
+          "new_X": 0
+        },
+        "raw_to_candidate": {
+          "gained_H": 0,
+          "lost_H": 4,
+          "new_X": 1
+        }
+      },
+      "counts": {
+        "baseline": {
+          "H": 3,
+          "M": 0,
+          "U": 9,
+          "X": 0
+        },
+        "candidate": {
+          "H": 2,
+          "M": 0,
+          "U": 9,
+          "X": 1
+        },
+        "raw": {
+          "H": 6,
+          "M": 0,
+          "U": 6,
+          "X": 0
+        }
+      }
+    },
+    "routes": 36,
+    "scope": "Historical questions shared across model conditions, not independent samples."
+  },
+  "E8": {
+    "baseline_complete": {
+      "count": 6,
+      "percent": 100.0,
+      "total": 6
+    },
+    "complete_count_change": -5,
+    "exact_user_only_complete": {
+      "count": 1,
+      "percent": 16.6667,
+      "total": 6
+    },
+    "negatives_without_user_candidate": {
+      "count": 2,
+      "percent": 100.0,
+      "total": 2
+    },
+    "scope": "Separate synthetic set. A strict topic or identifier filter on complete user turns. Answerable cases require all sources for the same user; negatives test whether the filter returns no user candidate."
+  },
+  "E9": {
+    "after": {
+      "audit_passed": true,
+      "effective_corrections": 0
+    },
+    "before": {
+      "audit_passed": true,
+      "effective_corrections": 1
+    },
+    "identical_projection_bytes": true,
+    "scope": "Two states of one temporary source. Projection audits are reported inputs.",
+    "undetected_change": true
+  },
+  "illustrations_not_observations": {
+    "fewer_calls": {
+      "batch": {
+        "calls": 1,
+        "complete": true,
+        "extra_items": 2
+      },
+      "separate": {
+        "calls": 2,
+        "complete": true,
+        "extra_items": 0
+      }
+    },
+    "incomplete_sources": {
+      "all_sources_complete": true,
+      "unrelated_user_fields": 0,
+      "user_only_missing": [
+        "size"
+      ]
+    },
+    "invisible_change": {
+      "platforms": [
+        7,
+        4
+      ],
+      "same_display": true
+    },
+    "stale_binding": {
+      "captured_price": 10,
+      "current_price": 15
+    }
+  },
+  "negative_control": {
+    "blind": {
+      "H": 1,
+      "U": 1
+    },
+    "comparable_pairs": 2,
+    "equal_marginals": true,
+    "informed": {
+      "H": 1,
+      "U": 1
+    },
+    "interrupted_pairs": 1,
+    "pairs": 3,
+    "scope": "Marginal counts do not establish pairwise agreement or an advantage."
+  }
+}

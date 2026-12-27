@@ -1,5 +1,12 @@
 # Research changelog
 
+## 0.2.0 — 2026-12-27
+
+- Add a second retrospective snapshot (E7–E12 and a separate incomplete review comparison), parallel English and Chinese papers, a small projected dataset, deterministic score analysis and four original runnable counterexamples.
+- Preserve the previous snapshot, its input, results, paper and command. The new command is `python3 -B -m smat_lab.snapshot2 check`.
+- During pre-release source reconciliation the single complete answer in condition A's candidate arm was found at position four, not position one. The published data use the corrected order. Marginal totals alone could not detect that transcription error.
+- These are observations and mechanism probes. No new causal effect, independent replication, permission to use private material or team multiplier is claimed.
+
 ## 0.1.0 — 2026-12-25
 
 - First retrospective snapshot: P1–P4 pilots, E1–E6 cases, incomplete blocks and a separate E5 repair series.

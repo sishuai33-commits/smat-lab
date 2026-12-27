@@ -6,6 +6,18 @@
 
 An independent, longitudinal research project on self-managing agent teams. Inspired by [Zhang et al.](https://arxiv.org/abs/2612.34628); **not** the authors' repository, a benchmark replication, or a model service. **Research snapshot 1** is our first retrospective technical report: [*Organizing Intelligence: Mechanisms and Early Evidence on Self-Managing Agent Teams*](paper/en.md) (not peer reviewed).
 
+## Research snapshot 2 · v0.2.0
+
+**[From Parallel Work to Correcting Mistaken Assumptions](paper/snapshot2.en.md)** · [中文](paper/snapshot2.zh-CN.md) · [Data and limits](docs/snapshot2.md)
+
+A filter can discard essential evidence. An audit can pass after information has disappeared. Two systems can tie on every answer while imposing different review burdens. E7–E12 examine those failure modes, plus a review comparison with an interrupted pair. This is retrospective work, not a measured team advantage.
+
+```sh
+python3 -B -m smat_lab.snapshot2 check
+python3 -B -m smat_lab.counterexamples
+python3 -B -m unittest discover -s tests -v
+```
+
 ## Long-term research question
 
 A team can execute a plan or help decide **what the plan should be**. When people set goals and non-negotiable boundaries, can agents diagnose bottlenecks, challenge initial premises, reorganize around new evidence, and propose stronger verification?

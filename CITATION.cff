@@ -4,8 +4,8 @@ title: "Organizing Intelligence: Mechanisms and Early Evidence on Self-Managing 
 type: software
 authors:
   - name: "SMAT Lab contributors"
-version: "0.1.0"
-date-released: "2026-12-25"
+version: "0.2.0"
+date-released: "2026-12-27"
 license:
   - MIT
   - CC-BY-4.0
